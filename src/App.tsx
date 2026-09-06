@@ -383,7 +383,7 @@ export default function AliAcademyNotes() {
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-rose-500/10 border border-rose-500/20 text-rose-400 text-xs font-bold uppercase tracking-wider">
               <Sparkles className="w-3.5 h-3.5" /> Assessment Hub
             </div>
-            <h2 className="text-3xl font-extrabold text-white">All Subjects Chapter & Test Notes</h2>
+            <h2 className="text-3xl font-extrabold text-white">All Subjects Chapter Test Papers</h2>
             <p className="text-slate-400 text-xs sm:text-sm">
               Practice chapter assessment sheets and notes dynamically loaded per grade.
             </p>
@@ -518,7 +518,7 @@ export default function AliAcademyNotes() {
                           rel="noopener noreferrer"
                           className="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl bg-slate-900 hover:bg-rose-600 text-slate-300 hover:text-white text-xs font-bold transition-all border border-slate-800 hover:border-rose-600 shadow-sm"
                         >
-                          Download Chapter <ArrowUpRight className="w-4 h-4" />
+                          Download Test <ArrowUpRight className="w-4 h-4" />
                         </a>
                       ) : (
                         <span className="text-xs text-slate-500 italic font-medium px-3 py-1.5 rounded-lg bg-slate-900/60 border border-slate-800/50">
