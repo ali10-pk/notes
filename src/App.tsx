@@ -30,15 +30,6 @@ interface Chapter {
   status: "Uploaded" | "Coming Soon";
 }
 
-interface ApiNoteData {
-  _id: string;
-  className: string;
-  subject: string;
-  chapters: Chapter[];
-  createdAt: string;
-  updatedAt: string;
-}
-
 interface FullBookNote {
   id: string;
   className: string;
